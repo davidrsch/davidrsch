@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:49:50Z",
+  "generated_at": "2026-11-29T13:07:18Z",
   "user_stats": {
     "name": "David",
     "createdAt": "2020-10-11T04:19:31Z",
@@ -11,38 +11,6 @@
     "contribution_calendar": {
       "totalContributions": 1187,
       "weeks": [
-        {
-          "contributionDays": [
-            {
-              "contributionCount": 0,
-              "date": "2025-11-23"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-11-24"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-11-25"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-11-26"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-11-27"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-11-28"
-            },
-            {
-              "contributionCount": 0,
-              "date": "2025-11-29"
-            }
-          ]
-        },
         {
           "contributionDays": [
             {
@@ -1704,6 +1672,14 @@
             {
               "contributionCount": 0,
               "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 0,
+              "date": "2026-11-29"
             }
           ]
         }
